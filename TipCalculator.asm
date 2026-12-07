@@ -1,11 +1,6 @@
 
 TITLE Tip Calculator Using Assembly Language
 
-; Group Members:
-; Samarpan Poudel
-; Ritik Pandey
-; Bigyan Timalsina
-;
 ; 32-bit x86 Assembly Language
 ; MASM and Irvine32 Library
 
